@@ -137,3 +137,9 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+#prueba de arcivos Ignorado: Archivos en la raiz, dentros de carpetas y carpetas
+prueba.pdf
+*png
+GIT/commitsprueba.txt
+PRUEBAS LOCALES
